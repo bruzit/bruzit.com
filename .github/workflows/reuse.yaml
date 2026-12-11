@@ -1,0 +1,17 @@
+---
+name: REUSE
+
+on:
+  pull_request:
+
+jobs:
+  reuse:
+    name: REUSE
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: pipx run reuse lint

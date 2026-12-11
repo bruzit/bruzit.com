@@ -1,6 +1,6 @@
 # Repository Template
 
-[![License](https://img.shields.io/github/license/bruzit/template)](LICENSE)
+[![License](https://img.shields.io/github/license/bruzit/template)](REUSE.toml)
 [![Last commit](https://img.shields.io/github/last-commit/bruzit/template)](https://github.com/bruzit/template/commits)
 [![MegaLinter](https://github.com/bruzit/template/actions/workflows/megalinter.yaml/badge.svg)](https://github.com/bruzit/template/actions/workflows/megalinter.yaml)
 [![Semantic Release](https://github.com/bruzit/template/actions/workflows/semantic-release.yaml/badge.svg)](https://github.com/bruzit/template/actions/workflows/semantic-release.yaml)
@@ -131,8 +131,11 @@ State the license and copyright holder.
 
 **This repository:**
 
-MIT License: [`LICENSE`](LICENSE)  
-Copyright © 2026 Martin Bružina
+Copyright © 2026 Martin Bružina. [REUSE 3.3](https://reuse.software/spec-3.3/) compliant; [`REUSE.toml`](REUSE.toml) maps paths to licenses:
+
+- Code (configuration, workflows): MIT, [`LICENSES/MIT.txt`](LICENSES/MIT.txt).
+- Content and visual style (`public/404.html`, `public/style.css`): all rights reserved, [`LICENSES/LicenseRef-Proprietary.txt`](LICENSES/LicenseRef-Proprietary.txt).
+- Third party: Libre Franklin (`public/fonts/`), SIL OFL 1.1, [`LICENSES/OFL-1.1.txt`](LICENSES/OFL-1.1.txt).
 
 ## References
 
