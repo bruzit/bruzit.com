@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.0](https://github.com/bruzit/bruzit.com/compare/v0.0.0...v0.1.0) (2026-12-11)
+
+### Features
+
+* add under construction page served as http 404 on cloudflare pages ([5e53efd](https://github.com/bruzit/bruzit.com/commit/5e53efd93736cccf98169813d7b6c5b4143d8bca))
+* license content and visual style as all rights reserved, code as mit, fonts as ofl ([e081fd7](https://github.com/bruzit/bruzit.com/commit/e081fd72a236388143d977368f4e9261a051099d))
+
+### Bug Fixes
+
+* drop hsts includesubdomains per dec-12 ([df550f0](https://github.com/bruzit/bruzit.com/commit/df550f06d1035788f5e63ebc42ae48f898a3377b))
+
 ## [0.2.0](https://github.com/bruzit/template/compare/v0.1.0...v0.2.0) (2026-11-26)
 
 ### Features
