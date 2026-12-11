@@ -50,6 +50,7 @@ jobs:
             test "$(curl -sS --retry 5 -o "$RUNNER_TEMP/body" -D "$RUNNER_TEMP/headers" -w '%{http_code}' "$URL$path")" = 404
             grep -qF 'Under construction' "$RUNNER_TEMP/body"
           done
+          test "$(curl -sS --retry 5 -o /dev/null -w '%{http_code}' "$URL/.well-known/security.txt")" = 200
           sed -n 's/^  //p' public/_headers | while IFS= read -r header; do
             grep -qiF "$header" "$RUNNER_TEMP/headers" || { echo "Missing: $header"; exit 1; }
           done
