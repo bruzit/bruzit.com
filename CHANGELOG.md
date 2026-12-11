@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.0](https://github.com/bruzit/bruzit.com/compare/v0.1.0...v0.2.0) (2026-12-11)
+
+### Features
+
+* add security.txt with expiry check ([46ea509](https://github.com/bruzit/bruzit.com/commit/46ea5099cb1371fde0d9f5462d1ac59e6a18d7f5))
+
 ## [0.1.0](https://github.com/bruzit/bruzit.com/compare/v0.0.0...v0.1.0) (2026-12-11)
 
 ### Features
