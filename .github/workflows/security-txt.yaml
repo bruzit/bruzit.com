@@ -1,0 +1,29 @@
+---
+name: security.txt
+
+on:
+  pull_request:
+    paths:
+      - public/.well-known/security.txt
+      - .github/workflows/security-txt.yaml
+  schedule:
+    - cron: "23 6 * * 1"
+
+jobs:
+  check:
+    name: Check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check Contact and Expires
+        run: |
+          grep -q '^Contact: https://' "$FILE"
+          left=$(( $(date -ud "$(sed -n 's/^Expires: //p' "$FILE")" +%s) - $(date -u +%s) ))
+          test "$left" -gt $((30 * 86400)) || { echo "Expires in less than 30 days"; exit 1; }
+          test "$left" -le $((366 * 86400)) || { echo "Expires more than a year ahead"; exit 1; }
+        env:
+          FILE: public/.well-known/security.txt
