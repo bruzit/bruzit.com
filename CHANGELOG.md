@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.0](https://github.com/bruzit/bruzit.com/compare/v0.2.0...v0.3.0) (2026-12-16)
+
+### Features
+
+* state ai assistance under editorial responsibility ([48bdbe8](https://github.com/bruzit/bruzit.com/commit/48bdbe8c253f4de63dca6fe5fe6eab426e439beb))
+
 ## [0.2.0](https://github.com/bruzit/bruzit.com/compare/v0.1.0...v0.2.0) (2026-12-11)
 
 ### Features
